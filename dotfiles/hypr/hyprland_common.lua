@@ -245,6 +245,7 @@ hl.window_rule({
 hl.window_rule({ name = "pob-tile",       tile = true,        match = { initial_title = "^(Path of Building.*)$" } })
 hl.window_rule({ name = "pob-linux-fix",  force_rgbx = true,  match = { initial_title = "^(.*Path of Building.*)$" } })
 hl.window_rule({ name = "battlenet-tile", tile = true,        match = { title = "^(Battle.net)$" } })
+hl.window_rule({ name = "solvedexile",       tile = true,     match = { initial_class = "solvedexile" } })
 
 hl.window_rule({
     name  = "tui-size",
