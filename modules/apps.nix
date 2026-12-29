@@ -6,10 +6,8 @@
       gimp3
       obs-studio
       qbittorrent
-      
-      wayvnc
 
-      rusty-path-of-building
+      wayvnc
 
       vesktop
       telegram-desktop
